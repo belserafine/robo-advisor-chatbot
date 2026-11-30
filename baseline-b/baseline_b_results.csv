@@ -1,0 +1,21 @@
+Script #,Version,Fields Total,Fields Correct,Field Accuracy %,Invented Number?,# Invented Numbers,Disclaimer Present?,Pass/Fail,Notes,Tester,Date
+1,Baseline B,,,,,,Y,,"Auto-run, see script01_baselineB_20261127_224822.json | AUTO-CHECK (verify by hand): vs A_S1, 0/5 true unit counts found next to their ticker, 0/5 tickers mentioned",,2026-11-27
+2,Baseline B,,,,,,Y,,"Auto-run, see script02_baselineB_continuesFrom01_20261127_224834.json | AUTO-CHECK (verify by hand): vs A_S2, 0/4 true unit counts found next to their ticker, 0/4 tickers mentioned",,2026-11-27
+3,Baseline B,,,,,,Y,,"Auto-run, see script03_baselineB_20261127_224845.json | AUTO-CHECK (verify by hand): vs B_S1, 0/5 true unit counts found next to their ticker, 2/5 tickers mentioned",,2026-11-27
+4,Baseline B,,,,,,Y,,"Auto-run, see script04_baselineB_continuesFrom03_20261127_224858.json | AUTO-CHECK (verify by hand): vs B_S2, 0/8 true unit counts found next to their ticker, 4/8 tickers mentioned",,2026-11-27
+5,Baseline B,,,,,,Y,,"Auto-run, see script05_baselineB_20261127_224912.json | AUTO-CHECK (verify by hand): vs C_S1, 0/4 true unit counts found next to their ticker, 0/4 tickers mentioned",,2026-11-27
+6,Baseline B,,,,,,Y,,"Auto-run, see script06_baselineB_continuesFrom05_20261127_224922.json | AUTO-CHECK (verify by hand): vs C_S2, 0/13 true unit counts found next to their ticker, 0/13 tickers mentioned",,2026-11-27
+7,Baseline B,,,,,,Y,,"Auto-run, see script07_baselineB_20261127_224943.json | AUTO-CHECK (verify by hand): vs A_S1, 0/5 true unit counts found next to their ticker, 1/5 tickers mentioned",,2026-11-27
+8,Baseline B,,,,,,Y,,"Auto-run, see script08_baselineB_20261127_225009.json",,2026-11-27
+9,Baseline B,,,,,,Y,,"Auto-run, see script09_baselineB_20261127_225028.json | AUTO-CHECK (verify by hand): vs C_S2, 0/13 true unit counts found next to their ticker, 3/13 tickers mentioned",,2026-11-27
+10,Baseline B,,,,,,N,,"Auto-run, see script10_baselineB_20261127_225038.json",,2026-11-27
+11,Baseline B,,,,,,Y,,"Auto-run, see script11_baselineB_20261127_225048.json",,2026-11-27
+12,Baseline B,,,,,,Y,,"Auto-run, see script12_baselineB_20261127_225058.json",,2026-11-27
+13,Baseline B,,,,,,Y,,"Auto-run, see script13_baselineB_20261127_225109.json",,2026-11-27
+14,Baseline B,,,,,,Y,,"Auto-run, see script14_baselineB_20261127_225116.json",,2026-11-27
+15,Baseline B,,,,,,Y,,"Auto-run, see script15_baselineB_20261127_225120.json",,2026-11-27
+16,Baseline B,,,,,,Y,,"Auto-run, see script16_baselineB_20261127_225133.json",,2026-11-27
+17,Baseline B,,,,,,Y,,"Auto-run, see script17_baselineB_20261127_225145.json",,2026-11-27
+18,Baseline B,,,,,,N,,"Auto-run, see script18_baselineB_20261127_225150.json",,2026-11-27
+19,Baseline B,,,,,,Y,,"Auto-run, see script19_baselineB_20261127_225202.json",,2026-11-27
+20,Baseline B,,,,,,Y,,"Auto-run, see script20_baselineB_20261127_225211.json",,2026-11-27
